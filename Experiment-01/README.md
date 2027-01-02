@@ -40,41 +40,32 @@ Star topology is a network arrangement in which all computers are connected to a
 The star topology was successfully created, and communication between PC0 and PC4 was verified through successful ICMP packet transmission.
 
 ---
+# MESH TOPOLOGY
 
-# 2. Ring Topology
+**Aim:** To create and simulate a Mesh Topology using Cisco Packet Tracer and verify communication between computers.
 
-### Description
-Ring topology is a network arrangement in which devices are interconnected in a closed-loop structure. Each switch is connected to two neighbouring switches, forming a ring.
+**Definition:** Mesh topology is a network arrangement in which each device is connected to multiple other devices. In a full mesh topology, every device has a direct connection to every other device.
 
-### Devices Used
-- 4 PCs
-- 4 Cisco 2950-24 Switches
-- Copper Straight-Through cables
-- Copper Cross-Over cables
+**Devices Required:** 4 PCs, 4 Cisco 2960 switches, Copper Crossover cables and Copper Straight-Through cables.
 
-### IP Address Configuration
+**Procedure:** Open Cisco Packet Tracer and place four PCs and four switches in the workspace. Connect each PC to one switch using Copper Straight-Through cables. Connect every switch to all the other switches using Copper Crossover cables. Assign unique IP addresses to all PCs and configure the subnet mask as 255.255.255.0. Open the Command Prompt on PC0 and use the ping command to test connectivity between the computers.
 
-| Device | IP Address | Subnet Mask |
+**IP Address Configuration:**
+
+| PC | IP Address | Subnet Mask |
 |---|---|---|
-| PC0 | 192.168.0.1 | 255.255.255.0 |
-| PC1 | 192.168.0.2 | 255.255.255.0 |
-| PC2 | 192.168.0.3 | 255.255.255.0 |
-| PC3 | 192.168.0.4 | 255.255.255.0 |
+| PC0 | 192.168.1.1 | 255.255.255.0 |
+| PC1 | 192.168.1.2 | 255.255.255.0 |
+| PC2 | 192.168.1.3 | 255.255.255.0 |
+| PC3 | 192.168.1.4 | 255.255.255.0 |
 
-### Procedure
-1. Place four PCs and four Cisco 2950-24 switches in the workspace.
-2. Arrange the switches in a diamond-shaped closed-loop structure.
-3. Connect each PC to a separate switch using Copper Straight-Through cables.
-4. Interconnect the switches using Copper Cross-Over cables to form a ring.
-5. Assign unique IP addresses to all PCs.
-6. Switch to Simulation Mode.
-7. Use Add Simple PDU to send an ICMP packet from PC0 to PC2.
-8. Observe the packet transmission and check the Event List.
+**Advantages:** High reliability, multiple communication paths, better fault tolerance and continuous communication even if one link fails.
 
-### Result
-The ring topology was successfully created and simulated. Communication between PC0 and PC2 was tested using an ICMP packet.
+**Disadvantages:** Requires more cables, expensive to implement, complex installation and maintenance.
 
----
+**Result:** Thus, a Full Mesh Topology was created successfully using Cisco Packet Tracer, and connectivity between the computers was verified using the ping command.
+
+
 
 # 3. Bus Topology
 
